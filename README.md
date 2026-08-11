@@ -10,7 +10,7 @@ I'm a third-year Computer Science student based in Malaysia, passionate about bo
   A web application currently in active development. Building upon an open-source engine to align with specific project scopes and asymmetry tracking features.
 * **[Reactive Game Architecture]**
   A side-scrolling mechanics game engineered with JavaScript and TypeScript, utilizing RxJS observables and Functional Reactive Programming to manage complex data flows.
-* **[MedTrack Application]**
+* **[Pulsely Application]**
   A mobile application developed using Kotlin and Android Studio. Engineered to help patients track their daily medication schedule and log symptoms.
 
 📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/calvin-tan-jian-wei-83a46741a/) | [Email](mailto:calvintan1100@gmail.com)
